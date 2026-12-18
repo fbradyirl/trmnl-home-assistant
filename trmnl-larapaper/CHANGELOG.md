@@ -10,6 +10,15 @@ between upstream releases takes a `-1`, `-2` suffix.
 Each entry starts with the bundled LaraPaper release's own notes (on the version that
 first bundles it), followed by the add-on's own changes under "Home Assistant add-on".
 
+## [0.52.1-1] - 2026-12-18
+
+### Home Assistant add-on (fbradyirl fork)
+
+- Fixed the 500 Server Error on every page behind the login (#206): Laravel's view
+  cache, written by root at start, left Livewire's compiled-view folders unwritable
+  for PHP-FPM. A new start-up hook hands the caches back to www-data.
+- Fork only: no prebuilt image, so the Supervisor builds the add-on on the device.
+
 ## [0.52.1] - 2026-12-18
 
 ### LaraPaper 0.52.1
